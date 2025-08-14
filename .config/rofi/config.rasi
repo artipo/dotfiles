@@ -1,0 +1,9 @@
+configuration{
+    modi: "window,drun,run,combi";
+    combi-modi: "window,drun,run";
+    icon-theme: "Papirus";
+    show-icons: true;
+    drun-display-format: "{icon} {name}";
+}
+
+@theme "gruvbox-dark-hard"

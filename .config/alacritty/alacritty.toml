@@ -1,0 +1,12 @@
+[general]
+live_config_reload = true
+import = [
+    "~/.config/alacritty/themes/themes/gruvbox_dark.toml"
+]
+
+[cursor]
+style = { shape = "Beam", blinking = "Off" }
+
+[terminal]
+shell = { program = "/bin/fish", args = ["-l"] }
+
