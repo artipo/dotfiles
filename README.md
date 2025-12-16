@@ -15,7 +15,7 @@ cose da intallare:
 - neovim
 - omf (script)
 - papirus-icon-theme
-- power-profile-deamons
+- power-profiles-daemon
 - rofi-wayland
 - roslyn (manual in ~/.local/share/)
 - steam
